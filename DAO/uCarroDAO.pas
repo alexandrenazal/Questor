@@ -5,6 +5,7 @@ interface
 uses
   System.SysUtils,
   System.Generics.Collections,
+
   uDAOBase,
   uCarro;
 
@@ -20,6 +21,8 @@ type
 
     procedure Excluir(AId: Integer);
 
+    Procedure limparCarros;
+
   end;
 
 implementation
@@ -33,12 +36,12 @@ begin
 
   try
 
-    SetSQL('INSERT INTO CARRO ' + '(IDCAR, MODELO, DT_LANCAMENTO_CAR) ' +
-      'VALUES ' + '(:IDCAR, :MODELO, :DT_LANCAMENTO_CAR)');
+    SetSQL('INSERT INTO CARRO ' + '(ID_CAR, MODELO_CAR, DT_LANCAMENTO_CAR) ' +
+      'VALUES ' + '(:ID_CAR, :MODELO_CAR, :DT_LANCAMENTO_CAR)');
 
-    Param('IDCAR', ACarro.Id);
-    Param('MODELO', ACarro.Modelo);
-    Param('DT_LANCAMENTO_CAR', ACarro.DataLancamento);
+    Param('ID_CAR', ACarro.Id);
+    Param('MODELO_CAR', ACarro.Modelo);
+    Param('DT_LANCAMENTO_CAR', FormatDateTime('yyyy-mm-dd', ACarro.DataLancamento));
 
     ExecSQL;
 
@@ -53,6 +56,26 @@ begin
 
 end;
 
+procedure TCarroDAO.limparCarros;
+begin
+   StartTransaction;
+
+  try
+
+    SetSQL('DELETE FROM CARRO' );
+
+    ExecSQL;
+
+    Commit;
+
+  except
+
+    Rollback;
+    raise;
+
+  end;
+end;
+
 procedure TCarroDAO.Alterar(ACarro: TCarro);
 begin
 
@@ -60,7 +83,7 @@ begin
 
   try
 
-    SetSQL('UPDATE CARRO SET ' + 'MODELO=:MODELO, ' +
+    SetSQL('UPDATE CARRO SET ' + 'MODELO_CAR=:MODELO, ' +
       'DT_LANCAMENTO_CAR=:DT_LANCAMENTO_CAR, ' + 'WHERE IDCAR=:IDCAR');
 
     Param('IDCAR', ACarro.Id);

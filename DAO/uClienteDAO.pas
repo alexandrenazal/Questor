@@ -21,6 +21,7 @@ type
 
     procedure Excluir(AId: Integer);
 
+    procedure LimparTabela;
 
   end;
 
@@ -35,12 +36,13 @@ begin
 
   try
 
-    SetSQL('INSERT INTO CLIENTE ' + '(ID, NOME, CPF) ' + 'VALUES ' +
+
+    SetSQL('INSERT INTO CLIENTE ' + '(ID_CLIENTE, NOME_CLI, CPF_CLI) ' + 'VALUES ' +
       '(:ID, :NOME, :CPF)');
 
     Param('ID', ACliente.Id);
     Param('NOME', ACliente.Nome);
-    Param('CPF', ACliente.Cpf);
+    Param('CPF', ACliente.CPF);
 
     ExecSQL;
 
@@ -52,6 +54,33 @@ begin
     raise;
 
   end;
+
+end;
+
+
+
+procedure TClienteDAO.LimparTabela;
+begin
+ StartTransaction;
+
+  try
+
+
+    SetSQL('DELETE FROM CLIENTE');
+
+
+
+    ExecSQL;
+
+    Commit;
+
+  except
+
+    Rollback;
+    raise;
+
+  end;
+
 
 end;
 
@@ -67,7 +96,7 @@ begin
 
     Param('ID', ACliente.Id);
     Param('NOME', ACliente.Nome);
-    Param('CPF', ACliente.Cpf);
+    Param('CPF', ACliente.CPF);
 
     ExecSQL;
 
@@ -105,6 +134,5 @@ begin
   end;
 
 end;
-
 
 end.

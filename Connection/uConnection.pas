@@ -16,7 +16,7 @@ uses
   FireDAC.UI.Intf,
   FireDAC.VCLUI.Wait,
   FireDAC.Stan.Pool,
-  FireDAC.Phys.IBBase;
+  FireDAC.Phys.IBBase,dialogs;
 
 type
   TConnection = class
@@ -55,7 +55,7 @@ begin
   FConnection.Params.DriverID := 'FB';
 
   FConnection.Params.Database :=
-      'C:\Banco\TESTE.FDB';
+      'C:\SISFONTES\QuestorTeste\BD\QUESTOR.FDB';
 
   FConnection.Params.UserName := 'SYSDBA';
   FConnection.Params.Password := 'masterkey';
@@ -72,8 +72,13 @@ end;
 
 procedure TConnection.Connect;
 begin
-  if not FConnection.Connected then
-    FConnection.Connected := True;
+  try
+    if not FConnection.Connected then
+      FConnection.Connected := True;
+  except
+    on E: Exception do
+      ShowMessage(E.ClassName + sLineBreak + E.Message);
+  end;
 end;
 
 procedure TConnection.Disconnect;

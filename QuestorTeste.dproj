@@ -130,6 +130,14 @@
         <DCCReference Include="DAO\uDAOBase.pas"/>
         <DCCReference Include="DAO\uClienteDAO.pas"/>
         <DCCReference Include="DAO\uCarroDAO.pas"/>
+        <DCCReference Include="Controller\uClienteController.pas"/>
+        <DCCReference Include="Controller\uCarroController.pas"/>
+        <DCCReference Include="Controller\uVendaController.pas"/>
+        <DCCReference Include="DAO\uVendaDAO.pas"/>
+        <DCCReference Include="uFrmprincipal.pas">
+            <Form>FrmPrincipal</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
         <BuildConfiguration Include="Base">
             <Key>Base</Key>
         </BuildConfiguration>
