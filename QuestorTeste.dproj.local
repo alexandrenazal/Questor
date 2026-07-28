@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2025/07/31 11:08:54.000.242,=C:\Users\Administrador\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/07/28 01:08:18.253,=C:\Users\Administrador\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/07/28 01:08:49.472,C:\SISFONTES\QuestorTeste\Unit1.dfm=C:\Users\Administrador\Documents\Embarcadero\Studio\Projects\Unit1.dfm</Transaction>
+    <Transaction>2026/07/28 01:08:49.472,C:\SISFONTES\QuestorTeste\Unit1.pas=C:\Users\Administrador\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/07/28 01:09:12.736,C:\SISFONTES\QuestorTeste\QuestorTeste.dproj=C:\Users\Administrador\Documents\Embarcadero\Studio\Projects\Project1.dproj</Transaction>
+    <Transaction>2026/07/28 01:09:28.527,C:\SISFONTES\QuestorTeste\Unit1.pas=</Transaction>
+    <Transaction>2026/07/28 01:09:32.655,=C:\SISFONTES\QuestorTeste\Unit2.pas</Transaction>
+    <Transaction>2026/07/28 01:10:27.995,=C:\SISFONTES\QuestorTeste\Unit3.pas</Transaction>
+    <Transaction>2026/07/28 01:12:25.836,C:\SISFONTES\QuestorTeste\Model\uCliente.pas=C:\SISFONTES\QuestorTeste\Unit2.pas</Transaction>
+    <Transaction>2026/07/28 01:14:07.296,C:\SISFONTES\QuestorTeste\Model\UCarro.pas=C:\SISFONTES\QuestorTeste\Unit3.pas</Transaction>
+    <Transaction>2026/07/28 01:14:25.987,=C:\SISFONTES\QuestorTeste\Unit2.pas</Transaction>
+    <Transaction>2026/07/28 01:15:14.187,C:\SISFONTES\QuestorTeste\Model\uvenda.pas=C:\SISFONTES\QuestorTeste\Unit2.pas</Transaction>
+    <Transaction>2026/07/28 01:22:31.834,=C:\SISFONTES\QuestorTeste\Unit1.pas</Transaction>
+    <Transaction>2026/07/28 01:23:25.764,C:\SISFONTES\QuestorTeste\Connection\uConnection.pas=C:\SISFONTES\QuestorTeste\Unit1.pas</Transaction>
+    <Transaction>2026/07/28 01:37:20.150,=C:\SISFONTES\QuestorTeste\Unit1.pas</Transaction>
+    <Transaction>2026/07/28 01:37:35.503,C:\SISFONTES\QuestorTeste\DAO\uDAOBase.pas=C:\SISFONTES\QuestorTeste\Unit1.pas</Transaction>
+    <Transaction>2026/07/28 01:39:17.498,=C:\SISFONTES\QuestorTeste\Unit1.pas</Transaction>
+    <Transaction>2026/07/28 01:39:54.437,C:\SISFONTES\QuestorTeste\DAO\uClienteDAO.pas=C:\SISFONTES\QuestorTeste\Unit1.pas</Transaction>
+    <Transaction>2026/07/28 01:54:06.196,=C:\SISFONTES\QuestorTeste\Unit1.pas</Transaction>
+    <Transaction>2026/07/28 01:55:45.349,C:\SISFONTES\QuestorTeste\DAO\uCarroDAO.pas=C:\SISFONTES\QuestorTeste\Unit1.pas</Transaction>
+  </Transactions>
+</BorlandProject>
